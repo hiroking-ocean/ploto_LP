@@ -5,6 +5,7 @@ https://ploto-app.com/fr/
 https://ploto-app.com/ko/
 https://ploto-app.com/es/
 https://ploto-app.com/pt-br/
+https://ploto-app.com/zh-tw/
 https://ploto-app.com/manual/basic.html
 https://ploto-app.com/en/manual/basic.html
 https://ploto-app.com/de/manual/basic.html
@@ -12,6 +13,7 @@ https://ploto-app.com/fr/manual/basic.html
 https://ploto-app.com/ko/manual/basic.html
 https://ploto-app.com/es/manual/basic.html
 https://ploto-app.com/pt-br/manual/basic.html
+https://ploto-app.com/zh-tw/manual/basic.html
 https://ploto-app.com/manual/gantt.html
 https://ploto-app.com/en/manual/gantt.html
 https://ploto-app.com/de/manual/gantt.html
@@ -19,6 +21,7 @@ https://ploto-app.com/fr/manual/gantt.html
 https://ploto-app.com/ko/manual/gantt.html
 https://ploto-app.com/es/manual/gantt.html
 https://ploto-app.com/pt-br/manual/gantt.html
+https://ploto-app.com/zh-tw/manual/gantt.html
 https://ploto-app.com/manual/kanban.html
 https://ploto-app.com/en/manual/kanban.html
 https://ploto-app.com/de/manual/kanban.html
@@ -26,6 +29,7 @@ https://ploto-app.com/fr/manual/kanban.html
 https://ploto-app.com/ko/manual/kanban.html
 https://ploto-app.com/es/manual/kanban.html
 https://ploto-app.com/pt-br/manual/kanban.html
+https://ploto-app.com/zh-tw/manual/kanban.html
 https://ploto-app.com/manual/note.html
 https://ploto-app.com/en/manual/note.html
 https://ploto-app.com/de/manual/note.html
@@ -33,6 +37,7 @@ https://ploto-app.com/fr/manual/note.html
 https://ploto-app.com/ko/manual/note.html
 https://ploto-app.com/es/manual/note.html
 https://ploto-app.com/pt-br/manual/note.html
+https://ploto-app.com/zh-tw/manual/note.html
 https://ploto-app.com/manual/whiteboard.html
 https://ploto-app.com/en/manual/whiteboard.html
 https://ploto-app.com/de/manual/whiteboard.html
@@ -40,6 +45,7 @@ https://ploto-app.com/fr/manual/whiteboard.html
 https://ploto-app.com/ko/manual/whiteboard.html
 https://ploto-app.com/es/manual/whiteboard.html
 https://ploto-app.com/pt-br/manual/whiteboard.html
+https://ploto-app.com/zh-tw/manual/whiteboard.html
 https://ploto-app.com/manual/matrix.html
 https://ploto-app.com/en/manual/matrix.html
 https://ploto-app.com/de/manual/matrix.html
@@ -47,6 +53,7 @@ https://ploto-app.com/fr/manual/matrix.html
 https://ploto-app.com/ko/manual/matrix.html
 https://ploto-app.com/es/manual/matrix.html
 https://ploto-app.com/pt-br/manual/matrix.html
+https://ploto-app.com/zh-tw/manual/matrix.html
 https://ploto-app.com/privacy/
 https://ploto-app.com/en/privacy/
 https://ploto-app.com/de/privacy/
@@ -75,6 +82,7 @@ https://ploto-app.com/fr/articles/
 https://ploto-app.com/ko/articles/
 https://ploto-app.com/es/articles/
 https://ploto-app.com/pt-br/articles/
+https://ploto-app.com/zh-tw/articles/
 https://ploto-app.com/articles/construction-schedule/
 https://ploto-app.com/en/articles/construction-schedule/
 https://ploto-app.com/articles/progress-dashboard/
