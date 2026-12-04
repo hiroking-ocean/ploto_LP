@@ -1,0 +1,17 @@
+{
+  "duration": 26.61,
+  "points": [
+    {
+      "id": "prompt",
+      "at": 0
+    },
+    {
+      "id": "build",
+      "at": 7.76
+    },
+    {
+      "id": "rainbow",
+      "at": 12.38
+    }
+  ]
+}

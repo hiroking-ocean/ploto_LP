@@ -1,0 +1,21 @@
+{
+  "duration": 23.88,
+  "points": [
+    {
+      "id": "columns",
+      "at": 0.51
+    },
+    {
+      "id": "todos",
+      "at": 4.16
+    },
+    {
+      "id": "memo",
+      "at": 10.2
+    },
+    {
+      "id": "sync",
+      "at": 14.17
+    }
+  ]
+}

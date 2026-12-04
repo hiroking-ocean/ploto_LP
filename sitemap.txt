@@ -61,6 +61,7 @@ https://ploto-app.com/fr/privacy/
 https://ploto-app.com/ko/privacy/
 https://ploto-app.com/es/privacy/
 https://ploto-app.com/pt-br/privacy/
+https://ploto-app.com/zh-tw/privacy/
 https://ploto-app.com/privacy/it/
 https://ploto-app.com/en/privacy/it/
 https://ploto-app.com/de/privacy/it/
@@ -68,6 +69,7 @@ https://ploto-app.com/fr/privacy/it/
 https://ploto-app.com/ko/privacy/it/
 https://ploto-app.com/es/privacy/it/
 https://ploto-app.com/pt-br/privacy/it/
+https://ploto-app.com/zh-tw/privacy/it/
 https://ploto-app.com/privacy/it/ai-skill/
 https://ploto-app.com/en/privacy/it/ai-skill/
 https://ploto-app.com/de/privacy/it/ai-skill/
@@ -75,6 +77,7 @@ https://ploto-app.com/fr/privacy/it/ai-skill/
 https://ploto-app.com/ko/privacy/it/ai-skill/
 https://ploto-app.com/es/privacy/it/ai-skill/
 https://ploto-app.com/pt-br/privacy/it/ai-skill/
+https://ploto-app.com/zh-tw/privacy/it/ai-skill/
 https://ploto-app.com/articles/
 https://ploto-app.com/en/articles/
 https://ploto-app.com/de/articles/
@@ -85,6 +88,7 @@ https://ploto-app.com/pt-br/articles/
 https://ploto-app.com/zh-tw/articles/
 https://ploto-app.com/articles/construction-schedule/
 https://ploto-app.com/en/articles/construction-schedule/
+https://ploto-app.com/zh-tw/articles/construction-schedule/
 https://ploto-app.com/articles/progress-dashboard/
 https://ploto-app.com/en/articles/progress-dashboard/
 https://ploto-app.com/de/articles/progress-dashboard/
@@ -92,6 +96,7 @@ https://ploto-app.com/fr/articles/progress-dashboard/
 https://ploto-app.com/ko/articles/progress-dashboard/
 https://ploto-app.com/es/articles/progress-dashboard/
 https://ploto-app.com/pt-br/articles/progress-dashboard/
+https://ploto-app.com/zh-tw/articles/progress-dashboard/
 https://ploto-app.com/articles/excel-koteihyo/
 https://ploto-app.com/en/articles/excel-koteihyo/
 https://ploto-app.com/de/articles/excel-koteihyo/
@@ -99,3 +104,4 @@ https://ploto-app.com/fr/articles/excel-koteihyo/
 https://ploto-app.com/ko/articles/excel-koteihyo/
 https://ploto-app.com/es/articles/excel-koteihyo/
 https://ploto-app.com/pt-br/articles/excel-koteihyo/
+https://ploto-app.com/zh-tw/articles/excel-koteihyo/

@@ -1,0 +1,21 @@
+{
+  "duration": 23.27,
+  "points": [
+    {
+      "id": "link",
+      "at": 0.6
+    },
+    {
+      "id": "hierarchy",
+      "at": 6.62
+    },
+    {
+      "id": "drag",
+      "at": 11.16
+    },
+    {
+      "id": "milestone",
+      "at": 17.81
+    }
+  ]
+}
